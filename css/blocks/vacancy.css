@@ -1,0 +1,60 @@
+.vacancy {
+    margin-bottom: 120px;
+}
+
+.vacancy__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.vacancy__title {
+    font-size: 60px;
+    font-weight: 200;
+    line-height: 72px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.vacancy__contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.vacancy__contacts-title {
+    font-size: 12px;
+    line-height: 14px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.vacancy__contacts-items {
+    font-size: 18px;
+    line-height: 22px;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.vacancy__tel:hover {
+    text-decoration: underline;
+}
+
+.vacancy__email:hover {
+    text-decoration: underline;
+}
+
+.vacancy__contacts-link {
+    font-size: 14px;
+    line-height: 18px;
+    text-decoration: underline;
+    cursor: pointer;
+    color: inherit;
+}
+
+.vacancy__contacts-link:hover {
+    color: rgba(29, 37, 45, 0.5);
+}

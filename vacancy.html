@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Вакансии - Sminex - ИНТЕКО</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__content">
+      <button class="header__menu" aria-label="Переключаетель меню">
+        <svg class="header__burger-icon" width="60" height="23" aria-hidden="true">
+          <use xlink:href="images/sprite.svg#icon-burger"></use>
+        </svg>
+      </button>
+      <a class="header__logo-link" href="#" aria-label="Переход на главную страницу Sminex">
+        <svg class="header__logo" width="115" height="27" aria-hidden="true">
+          <use xlink:href="images/sprite.svg#icon-logo"></use>
+        </svg>
+      </a>
+    </div>
+  </header>
+  <main>
+    <!-- Вакансии -->
+    <section class="vacancy">
+      <div class="container">
+        <div class="vacancy__header">
+          <h1 class="vacancy__title">Вакансии</h1>
+          <div class="vacancy__contacts">
+            <span class="vacancy__contacts-title">Контакты HR-отдела</span>
+            <div class="vacancy__contacts-items">
+              <span class="vacancy__tel">+7 (495) 487-88-08</span>
+              <svg class="vacancy__icon" width="1" height="20" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#icon-line"></use>
+              </svg>
+              <span class="vacancy__email">hr@sminex.com</span>
+            </div>
+            <a class="vacancy__contacts-link" href="#">Отправить резюме</a>
+          </div>
+        </div>
+        <ul class="vacancy-list">
+          <li class="vacancy-list__items">
+            <a href="#" class="vacancy-info">
+              <span class="vacancy-info__name">руководитель группы продаж через sminex club</span>
+              <span class="vacancy-info__price">240&nbsp;000&nbsp;руб.</span>
+            </a>
+          </li>
+          <li class="vacancy-list__items">
+            <a href="#" class="vacancy-info">
+              <span class="vacancy-info__name">руководитель группы архитекторов (планировочные решения)</span>
+              <span class="vacancy-info__price">от&nbsp;230&nbsp;000 до&nbsp;345&nbsp;000&nbsp;руб.</span>
+            </a>
+          </li>
+          <li class="vacancy-list__items">
+            <a href="#" class="vacancy-info">
+              <span class="vacancy-info__name">администратор ресепшен/секретарь</span>
+              <span class="vacancy-info__price">от&nbsp;65&nbsp;000 до&nbsp;85&nbsp;000&nbsp;руб.</span>
+            </a>
+          </li>
+          <li class="vacancy-list__items">
+            <a href="#" class="vacancy-info">
+              <span class="vacancy-info__name">ведущий специалист по&nbsp;закупкам (отделочные материалы)</span>
+              <span class="vacancy-info__price">от&nbsp;195&nbsp;000 до&nbsp;290&nbsp;000&nbsp;руб.</span>
+            </a>
+          </li>
+          <li class="vacancy-list__items">
+            <a href="#" class="vacancy-info">
+              <span class="vacancy-info__name">ведущий специалист по&nbsp;закупкам (инженерное оборудование)</span>
+              <span class="vacancy-info__price">от 190 000 до 290 000 руб.</span>
+            </a>
+          </li>
+          <li class="vacancy-list__items">
+            <a href="#" class="vacancy-info">
+              <span class="vacancy-info__name">начальник отдела проектирования&nbsp;кр (проектное бюро)</span>
+              <span class="vacancy-info__price">з/п по&nbsp;итогам собеседования</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="vacancy-respond">
+      <div class="container">
+        <div class="vacancy-respond__header">
+          <h2 class="vacancy-respond__title">отправить резюме</h2>
+          <span class="vacancy-respond__text">Мы&nbsp;свяжемся с&nbsp;вами, когда появится подходящая
+            вакансия</span>
+        </div>
+        <form active="#" method="post">
+          <fieldset class="respond-form">
+            <div class="respond-form__fields">
+              <div class="custom-input">
+                <input class="custom-input__field" id="name" type="text" required>
+                <label class="custom-input__label" for="name">Имя*</label>
+                <span class="custom-input__error visually-hidden">Некорректное значение</span>
+              </div>
+              <div class="custom-input">
+                <input class="custom-input__field" id="phone" type="text" required>
+                <label class="custom-input__label" for="phone">Телефон*</label>
+                <span class="custom-input__error visually-hidden">Некорректное значение</span>
+              </div>
+              <div class="custom-input">
+                <input class="custom-input__field" id="last-name" type="text" required>
+                <label class="custom-input__label" for="last-name">Фамилия*</label>
+                <span class="custom-input__error visually-hidden">Некорректное значение</span>
+              </div>
+              <div class="custom-input">
+                <input class="custom-input__field" id="email" type="text" required>
+                <label class="custom-input__label" for="email">E-mail*
+                </label>
+                <svg class="custom-input__icon" width="28" height="28" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-email"></use>
+                </svg>
+                <span class="custom-input__error visually-hidden">Некорректное значение</span>
+              </div>
+              <div class="custom-input">
+                <input class="custom-input__field" id="position" type="text" required>
+                <label class="custom-input__label" for="position">Желаемая должность*</label>
+                <span class="custom-input__error visually-hidden">Некорректное значение</span>
+              </div>
+              <div class="custom-input">
+                <input class="custom-input__field" id="resume-link" type="text" required>
+                <label class="custom-input__label" for="resume-link">Ссылка на резюме*</label>
+                <svg class="custom-input__icon" width="28" height="28" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-link"></use>
+                </svg>
+                <span class="custom-input__error visually-hidden">Некорректное значение</span>
+              </div>
+            </div>
+          </fieldset>
+          <div class="custom-checkbox">
+            <input class="custom-checkbox__field visually-hidden" type="checkbox" id="accept" required>
+            <label class="custom-checkbox__label" for="accept">Даю согласие на&nbsp;обработку <a
+                class="custom-checkbox__link" href="#">персональных данных</a>
+              <svg class="custom-checkbox__icon" width="10" height="10" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#icon-accept"></use>
+              </svg>
+            </label>
+          </div>
+          <button class="respond-form__btn" type="submit">
+            Отправить заявку
+          </button>
+        </form>
+      </div>
+    </section>
+    <div class="cookie cookie--active">
+      <button class="cookie__close-btn" type="button" aria-label="Закрыть уведомление">
+        <svg class="cookie__icon" width="20" height="20" aria-hidden="true">
+          <use xlink:href="images/sprite.svg#icon-close"></use>
+        </svg>
+      </button>
+      <p class="cookie__text">Мы&nbsp;используем файлы cookie для улучшения работы этого сайта. Для получения
+        дополнительной информации ознакомьтесь с&nbsp;нашей <a class="cookie__link" href="#">Политикой
+          конфиденциальности</a></p>
+      <a href="#" class="cookie__btn">Подробнее</a>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <a class="footer__logo-link" href="#" aria-label="Переход на главную страницу Sminex">
+          <svg class="footer__logo" width="115" height="27" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-logo"></use>
+          </svg>
+        </a>
+        <div class="footer__nav">
+          <ul class="footer__nav-list">
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Коротко о нас</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Создаем уникальные проекты</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Служба комфорта</a>
+            </li>
+          </ul>
+          <ul class="footer__nav-list">
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Работодатель №1</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Информационный центр</a>
+            </li>
+            <li class="footer__nav-item">
+              <a class="footer__nav-link" href="#">Sminex Club</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+
+</html>

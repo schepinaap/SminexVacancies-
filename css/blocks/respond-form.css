@@ -1,0 +1,44 @@
+.respond-form {
+    border: none;
+    margin: 0;
+    margin-bottom: 48px;
+    padding: 0;
+}
+
+.respond-form__fields {
+    display: grid;
+    grid-template-columns: 540px 540px;
+    gap: 34px 40px;
+}
+
+.respond-form__btn {
+    display: block;
+    margin: 0 auto;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20px;
+    color:#1D252D;
+    background-color: #D6D2C4;
+    border-radius: 40px;
+    border: none;
+    width: 320px;
+    padding: 18px;
+    cursor: pointer;
+}
+
+.respond-form__btn:hover {
+    color: #fff;
+    background-color: #1D252D;
+}
+
+.respond-form__btn:focus {
+    color: #fff;
+    background-color: #0E1114;
+}
+
+.respond-form__btn[disabled] {
+    pointer-events: none;
+    background-color: rgba(214, 210, 196, 0.5);
+    border: 1px solid rgba(214, 210, 196, 0.5);
+    color: rgba(29, 37, 45, 0.5);
+}

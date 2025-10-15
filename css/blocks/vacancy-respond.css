@@ -1,0 +1,28 @@
+.vacancy-respond {
+    margin-bottom: 120px;
+}
+
+.vacancy-respond__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 48px;
+}
+
+.vacancy-respond__title {
+    font-size: 48px;
+    font-weight: 200;
+    line-height: 58px;
+    text-transform: uppercase;
+    margin: 0;
+
+}
+
+.vacancy-respond__text {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20px;
+    text-align: right;
+    width: 280px;
+}

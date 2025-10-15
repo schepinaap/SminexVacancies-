@@ -1,0 +1,21 @@
+/* Global */
+
+@import "global/fonts.css";
+@import "global/reboot.css";
+@import "global/container.css";
+@import "global/visually-hidden.css";
+
+/* Blocks */
+
+@import "blocks/header.css";
+@import "blocks/footer.css";
+@import "blocks/cookie.css";
+@import "blocks/vacancy-list.css";
+@import "blocks/vacancy-info.css";
+@import "blocks/vacancy.css";
+@import "blocks/vacancy-respond.css";
+@import "blocks/respond-form.css";
+@import "blocks/custom-input.css";
+@import "blocks/custom-checkbox.css";
+
+
